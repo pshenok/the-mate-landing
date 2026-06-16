@@ -401,37 +401,51 @@ tailwind.config = {
         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green opacity-75"></span>
         <span class="relative inline-flex rounded-full h-2 w-2 bg-green"></span>
       </span>
-      AI-native · Built for home services
+      Live · Angela is answering calls right now
     </div>
 
     <!-- H1 -->
     <h1 class="fadeUp d2 font-display font-bold mt-8 text-ink leading-[1.04] tracking-[-0.03em] text-balance"
         style="font-size: clamp(34px, 5.6vw, 84px);">
-      The AI-native<br>
+      Don't trust AI on the phone?<br>
       <span class="italic text-ink/80 relative inline-block pb-3">
-        operating system
+        Call ours and find out.
         <svg aria-hidden="true" class="absolute left-0 bottom-0 w-full" viewBox="0 0 400 12" preserveAspectRatio="none">
           <path d="M2 8 Q 100 2, 200 7 T 398 5" stroke="#5b5bd6" stroke-width="3" fill="none" stroke-linecap="round"/>
         </svg>
-      </span><br>
-      for home services.
+      </span>
     </h1>
 
     <!-- Sub -->
-    <p class="fadeUp d3 mt-10 max-w-2xl mx-auto text-lg text-muted text-pretty">
-      One always-on voice that <span class="text-ink font-medium">answers, qualifies, dispatches and books</span> — so HVAC, plumbing, electrical and roofing shops never lose another job to voicemail.
+    <p class="fadeUp d3 mt-8 max-w-2xl mx-auto text-xl text-muted text-pretty">
+      Angela is TheMate — the AI-native operating system for home services. She answers your shop's phone 24/7, books the job, and only wakes you for real emergencies. <span class="text-ink font-medium">She's live right now — call and judge for yourself.</span>
     </p>
 
     <!-- CTAs -->
     <div class="fadeUp d4 mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
       <a href="tel:+18587804848" class="btn-primary inline-flex items-center gap-2 px-7 py-4 rounded-full text-base font-medium">
         <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.36 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.86a16 16 0 0 0 6.06 6.06l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Call now
+        Call &amp; hear it live
       </a>
-      <a href="#how" class="btn-ghost inline-flex items-center gap-2 px-7 py-4 rounded-full text-base font-medium">
+      <a href="#loop" class="btn-ghost inline-flex items-center gap-2 px-7 py-4 rounded-full text-base font-medium">
         <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
         See how it works
       </a>
+    </div>
+
+    <!-- Call reassurance -->
+    <p class="fadeUp d4 mt-4 text-sm text-muted max-w-xl mx-auto">
+      <span class="font-mono text-ink">(858) 780-4848</span> · A real AI named Angela picks up — not a salesperson. Ask her anything, like you're a customer with a busted water heater. ~30 sec.
+    </p>
+
+    <!-- What to try saying (tablet/desktop) -->
+    <div class="fadeUp d5 mt-6 hidden sm:block max-w-2xl mx-auto">
+      <div class="text-xs font-mono uppercase tracking-wider text-muted mb-2">When she answers, try saying</div>
+      <div class="grid sm:grid-cols-3 gap-2">
+        <div class="p-3 rounded-xl bg-white/60 border border-white/80 text-ink2 text-sm">“My water heater's leaking — can someone come today?”</div>
+        <div class="p-3 rounded-xl bg-white/60 border border-white/80 text-ink2 text-sm">“How much for an AC tune-up?”</div>
+        <div class="p-3 rounded-xl bg-white/60 border border-white/80 text-ink2 text-sm">“Wait — are you a real person?”</div>
+      </div>
     </div>
 
     <!-- Trust row -->
@@ -482,12 +496,12 @@ tailwind.config = {
       <div class="grid grid-cols-12 gap-6 items-center lg:h-full pt-4 lg:pt-10">
 
         <!-- LEFT: Activity timeline -->
-        <div class="col-span-12 lg:col-span-4 order-2 lg:order-1">
+        <div class="hidden sm:block col-span-12 lg:col-span-4 order-2 lg:order-1">
           <div class="glass rounded-3xl p-5 float-a">
             <div class="flex items-center justify-between mb-4">
               <div class="flex items-center gap-2">
                 <div class="w-2 h-2 rounded-full bg-green live-dot"></div>
-                <span class="text-xs font-mono uppercase tracking-wider text-muted">Live activity</span>
+                <span class="text-xs font-mono uppercase tracking-wider text-muted">Sample night</span>
               </div>
               <span class="text-xs text-muted">Tonight</span>
             </div>
@@ -558,8 +572,8 @@ tailwind.config = {
         </div>
 
         <!-- CENTER: iPhone -->
-        <div class="col-span-12 lg:col-span-4 flex justify-center order-1 lg:order-2">
-          <div class="float-phone">
+        <div class="col-span-12 lg:col-span-4 flex flex-col items-center order-1 lg:order-2">
+          <a href="tel:+18587804848" class="float-phone block" aria-label="Call the live TheMate AI line at (858) 780-4848">
             <div class="iphone">
               <div class="iphone-screen">
                 <!-- Dynamic Island -->
@@ -590,7 +604,7 @@ tailwind.config = {
                   <!-- TheMate speaking pill -->
                   <div class="mt-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm">
                     <span class="w-1.5 h-1.5 rounded-full bg-green live-dot"></span>
-                    <span class="text-xs font-medium">TheMate speaking</span>
+                    <span class="text-xs font-medium" id="callStatus">Angela speaking</span>
                   </div>
 
                   <!-- Waveform -->
@@ -612,7 +626,7 @@ tailwind.config = {
 
                   <!-- Transcript snippet -->
                   <div class="mt-3 px-5 text-center">
-                    <p class="text-xs text-white/60 leading-relaxed italic">"Thanks for calling Mitchell HVAC — happy to help. Is this for a service visit or a new install?"</p>
+                    <p class="text-xs text-white/60 leading-relaxed italic" id="callTranscript">"Thanks for calling — happy to help. Is your AC not turning on, or running but not cooling?"</p>
                   </div>
 
                   <!-- Call controls (decorative) -->
@@ -632,11 +646,12 @@ tailwind.config = {
                 <div class="home-indicator"></div>
               </div>
             </div>
-          </div>
+          </a>
+          <p class="sm:hidden text-center text-xs text-muted mt-4">A demo of the call. <span class="text-ink font-medium">Tap to hear the real one</span> — (858) 780-4848.</p>
         </div>
 
         <!-- RIGHT: Knowledge card -->
-        <div class="col-span-12 lg:col-span-4 order-3">
+        <div class="hidden sm:block col-span-12 lg:col-span-4 order-3">
           <div class="glass-dark rounded-3xl p-5 float-b">
             <div class="flex items-center justify-between mb-4">
               <div class="flex items-center gap-2">
@@ -703,6 +718,8 @@ tailwind.config = {
         </div>
       </div>
     </div>
+
+    <p class="text-center text-[11px] text-muted mt-6 mb-1">Illustrative — a typical night handled by TheMate. The real thing runs on your number.</p>
 
     <!-- Pill tags row — verticals -->
     <div class="fadeUp d8 mt-12 lg:mt-14 flex flex-wrap items-center justify-center gap-2">
@@ -789,7 +806,7 @@ tailwind.config = {
         <div class="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-danger/10 blur-2xl"></div>
         <div class="relative flex items-start justify-between gap-4">
           <div>
-            <div class="font-display font-bold leading-none tracking-[-0.03em] text-ink" style="font-size: clamp(64px, 8vw, 112px);">80<span class="text-danger">%</span></div>
+            <div class="font-display font-bold leading-none tracking-[-0.03em] text-ink" style="font-size: clamp(64px, 8vw, 112px);"><span data-count="80">80</span><span class="text-danger">%</span></div>
             <p class="mt-3 text-ink2 max-w-sm">of callers who reach voicemail <span class="font-medium">never call back.</span> They dial the next result.</p>
           </div>
           <div class="w-12 h-12 rounded-xl bg-danger/10 text-danger flex items-center justify-center shrink-0">
@@ -803,7 +820,7 @@ tailwind.config = {
         <div class="w-10 h-10 rounded-lg bg-warn/15 text-warn flex items-center justify-center mb-4">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
         </div>
-        <div class="font-display font-bold leading-none tracking-[-0.03em] text-ink" style="font-size: clamp(40px, 5vw, 60px);">21<span class="text-warn">×</span></div>
+        <div class="font-display font-bold leading-none tracking-[-0.03em] text-ink" style="font-size: clamp(40px, 5vw, 60px);"><span data-count="21">21</span><span class="text-warn">×</span></div>
         <p class="mt-3 text-sm text-muted">better lead conversion when you answer in under 5 minutes.</p>
       </div>
 
@@ -814,6 +831,20 @@ tailwind.config = {
         </div>
         <div class="font-display font-bold leading-none tracking-[-0.03em] text-ink" style="font-size: clamp(40px, 5vw, 60px);"><span class="text-[#1ba85f]">$</span>500<span class="text-ink/40">+</span></div>
         <p class="mt-3 text-sm text-muted">average job value at risk each time a call hits voicemail.</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-6">
+      <div class="reveal glass-dark rounded-3xl p-6 sm:p-7 flex flex-col sm:flex-row items-center justify-between gap-5">
+        <div class="text-center sm:text-left">
+          <div class="flex items-center justify-center sm:justify-start gap-2 text-xs font-mono uppercase tracking-wider text-green mb-1.5"><span class="w-2 h-2 rounded-full bg-green live-dot"></span> Live right now</div>
+          <p class="text-white font-display font-semibold text-lg leading-tight">Want to hear the call that doesn't go to voicemail?</p>
+          <p class="text-white/60 text-sm mt-1">Call Angela and pretend you're a customer. 30 seconds, no sign-up.</p>
+        </div>
+        <a href="tel:+18587804848" class="btn-accent inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-medium shrink-0">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.36 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.86a16 16 0 0 0 6.06 6.06l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (858) 780-4848
+        </a>
       </div>
     </div>
   </div>
@@ -1222,6 +1253,7 @@ tailwind.config = {
 <!-- INTEGRATIONS STRIP -->
 <section class="py-14 border-y border-line bg-white/40">
   <div class="max-w-6xl mx-auto px-6 lg:px-10">
+    <p class="text-center text-base text-ink2 text-pretty max-w-xl mx-auto mb-6">Already answering calls for a working plumbing shop — and <a href="tel:+18587804848" class="text-accent font-medium underline decoration-accent/40 underline-offset-4">live on our own line right now</a>.</p>
     <p class="text-center text-xs font-mono uppercase tracking-wider text-muted mb-7">Works alongside the tools you already run on</p>
     <div class="flex flex-wrap items-center justify-center gap-x-8 lg:gap-x-12 gap-y-4 font-display font-semibold text-ink/70">
       <span class="text-base lg:text-lg">ServiceTitan</span>
@@ -1296,7 +1328,7 @@ tailwind.config = {
           <svg aria-hidden="true" class="faq-chevron shrink-0 text-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </summary>
         <div class="px-6 pb-6 -mt-1 text-muted text-pretty">
-          Most don't notice. TheMate sounds natural, handles interruptions, and knows when to stop talking. If a caller asks directly, TheMate answers honestly — and most people keep going because they're getting useful answers.
+          Most don't notice. TheMate sounds natural, handles interruptions, and knows when to stop talking. If a caller asks directly, TheMate answers honestly — and most people keep going because they're getting useful answers. Don't take our word for it — <a href="tel:+18587804848" class="text-accent font-medium underline decoration-accent/40 underline-offset-4">call (858) 780-4848</a> and see if you can tell.
         </div>
       </details>
 
@@ -1306,7 +1338,7 @@ tailwind.config = {
           <svg aria-hidden="true" class="faq-chevron shrink-0 text-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </summary>
         <div class="px-6 pb-6 -mt-1 text-muted text-pretty">
-          No menus, no "press 1." A homeowner says *"my basement is flooding"* — TheMate understands urgency, pages your on-call plumber, and tells the caller help's on the way. An IVR makes them dial 7 and listen to hold music.
+          No menus, no "press 1." A homeowner says *"my basement is flooding"* — TheMate understands urgency, pages your on-call plumber, and tells the caller help's on the way. An IVR makes them dial 7 and listen to hold music. Call it and try interrupting it mid-sentence — <a href="tel:+18587804848" class="text-accent font-medium underline decoration-accent/40 underline-offset-4">(858) 780-4848</a>.
         </div>
       </details>
 
@@ -1337,6 +1369,16 @@ tailwind.config = {
         </summary>
         <div class="px-6 pb-6 -mt-1 text-muted text-pretty">
           Anytime. Text or email us — *"diagnostic fee is now $89"*, *"we don't service zip 78250 anymore"*, *"add tankless installs at $2,800–4,500."* It's live within hours. No re-training call, no contract amendment.
+        </div>
+      </details>
+
+      <details class="reveal glass rounded-2xl group">
+        <summary class="flex items-center justify-between p-6">
+          <span class="font-display font-semibold text-lg text-ink">What does it cost?</span>
+          <svg aria-hidden="true" class="faq-chevron shrink-0 text-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="px-6 pb-6 -mt-1 text-muted text-pretty">
+          No setup fee, no long contract, cancel anytime. We size a simple monthly plan to your call volume — and walk you through the numbers on a quick call. Want the fastest answer? Call the line and ask Angela: <a href="tel:+18587804848" class="text-accent font-medium underline decoration-accent/40 underline-offset-4">(858) 780-4848</a>.
         </div>
       </details>
     </div>
@@ -1458,6 +1500,72 @@ tailwind.config = {
   // Footer year
   const yearEl = document.getElementById('footer-year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // Live-call transcript loop — proves it's a real conversation, not a frozen mock
+  (function(){
+    const t = document.getElementById('callTranscript');
+    const s = document.getElementById('callStatus');
+    if (!t || !s) return;
+    const turns = [
+      { status:'Angela speaking', text:'"Thanks for calling — happy to help. Is your AC not turning on, or running but not cooling?"' },
+      { status:'Caller speaking', text:'"It’s totally dead. And it’s 95 out — my mom’s 80 and home."' },
+      { status:'Angela speaking', text:'"Got it, that’s a priority. I’m flagging this urgent and paging your on-call tech now."' },
+      { status:'Caller speaking', text:'"Oh thank you. How soon can someone get here?"' },
+      { status:'Angela speaking', text:'"You’re booked for a 2–4pm window today — I just texted you the confirmation."' }
+    ];
+    let i = 0;
+    t.style.transition = 'opacity .28s ease';
+    setInterval(() => {
+      i = (i + 1) % turns.length;
+      t.style.opacity = '0';
+      setTimeout(() => {
+        t.textContent = turns[i].text;
+        s.textContent = turns[i].status;
+        t.style.opacity = '';
+      }, 280);
+    }, 2900);
+  })();
+
+  // Count-up on the argument-carrying numbers when they scroll into view
+  (function(){
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ease = x => 1 - Math.pow(1 - x, 3);
+    function ramp(el){
+      const target = parseFloat(el.getAttribute('data-count'));
+      if (isNaN(target)) return;
+      if (reduce) { el.textContent = String(target); return; }
+      const dur = 1100; let start = null;
+      function step(ts){
+        if (start === null) start = ts;
+        const p = Math.min((ts - start) / dur, 1);
+        el.textContent = String(Math.round(ease(p) * target));
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    const cio = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { ramp(e.target); cio.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
+  })();
+
+  // Tuck the mobile call bar away when the final CTA (its own call button) is on screen
+  (function(){
+    const bar = document.getElementById('mobileCallBar');
+    const cta = document.getElementById('cta');
+    if (!bar || !cta) return;
+    bar.style.transition = 'transform .3s ease';
+    const bio = new IntersectionObserver((entries) => {
+      entries.forEach(e => { bar.style.transform = e.isIntersecting ? 'translateY(160%)' : ''; });
+    }, { threshold: 0.25 });
+    bio.observe(cta);
+  })();
 </script>
+
+<!-- Mobile sticky call bar -->
+<a id="mobileCallBar" href="tel:+18587804848" class="md:hidden fixed inset-x-3 bottom-3 z-50 btn-accent rounded-full px-5 py-3.5 flex items-center justify-center gap-2 text-base font-medium shadow-xl" style="padding-bottom:calc(0.875rem + env(safe-area-inset-bottom))">
+  <span class="relative flex w-2 h-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-60"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-white"></span></span>
+  Call Angela live — hear it now
+</a>
 </body>
 </html>
